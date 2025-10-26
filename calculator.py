@@ -1,5 +1,5 @@
 """
-A simple calculator module with basic arithmetic operations.
+A very simple calculator module with basic arithmetic operations.
 """
 
 def add(x, y):
@@ -40,3 +40,4 @@ if __name__ == "__main__":
         print(f"{num1} / {num3} = {divide(num1, num3)}")
     except ValueError as e:
         print(e)
+
